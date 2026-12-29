@@ -1,0 +1,7 @@
+Build target: arm-none-eabi, Cortex-M3, Thumb
+Compiler: Clang 17.0.0
+Linker: LLD
+Optimization: -Oz
+Freestanding, no C library, no startup runtime.
+Entry point: Reset_Handler at 0x080000EC
+Vector table: 0x08000000

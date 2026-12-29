@@ -1,0 +1,21 @@
+     VMA      LMA     Size Align Out     In      Symbol
+ 8000000  8000000       ec     4 .isr_vector
+ 8000000  8000000       ec     4         /tmp/main-0024ca.o:(.isr_vector)
+ 8000000  8000000       ec     1                 vector_table
+ 80000ec  80000ec       50     4 .text
+ 80000ec  80000ec        4     2         /tmp/main-0024ca.o:(.text.Default_Handler)
+ 80000ec  80000ec        0     1                 $t
+ 80000ed  80000ed        4     1                 Default_Handler
+ 80000f0  80000f0       4c     4         /tmp/main-0024ca.o:(.text.Reset_Handler)
+ 80000f0  80000f0        0     1                 $t
+ 80000f1  80000f1       4c     1                 Reset_Handler
+ 8000130  8000130        0     1                 $d
+ 800013c  800013c        0     1         . = ALIGN ( 4 )
+ 800013c  800013c       10     4 .ARM.exidx
+ 800013c  800013c       10     4         <internal>:(.ARM.exidx)
+       0        0       80     4 .symtab
+       0        0       80     4         <internal>:(.symtab)
+       0        0       38     1 .shstrtab
+       0        0       38     1         <internal>:(.shstrtab)
+       0        0       3c     1 .strtab
+       0        0       3c     1         <internal>:(.strtab)

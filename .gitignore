@@ -1,0 +1,8 @@
+﻿Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+flash_test.bin
+.vscode/
+.idea/
+*.swp
